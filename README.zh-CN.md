@@ -4,6 +4,10 @@
 
 [English](README.md) · v0.1
 
+<p align="center">
+  <img src="./assets/codexrider-comic.png" alt="CodexRider Workflow Comic" width="100%" />
+</p>
+
 CodexRider 是一个 Agent Skill，让 Gemini/Antigravity 通过规范的任务委派与验收流程，驾驭本地安装的 Codex CLI。
 
 **与 Gemini 讨论，用 Codex 执行，以证据验收。**
